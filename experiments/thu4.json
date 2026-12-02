@@ -1,0 +1,10 @@
+{
+  "note": "Add 200 synthetic images to the 30 real images to check whether mixed training improves real-image AP50.",
+  "real": 1,
+  "synth": { "count": 100 },
+  "augment": { "mosaic": 1.0 },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

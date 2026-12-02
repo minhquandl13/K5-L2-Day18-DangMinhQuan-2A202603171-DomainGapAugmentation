@@ -1,7 +1,7 @@
 # Báo cáo Day 18
 
 Mã số: 2A202603171
-Link fork GitHub: https://github.com/minhquandl13/K5-L2-Lab-Day18-DangMinhQuan-2A202603171-DomainGapAugmentation.git
+Link fork GitHub: https://github.com/minhquandl13/K5-L2-Day18-DangMinhQuan-2A202603171-DomainGapAugmentation
 Nơi train và thiết bị: Máy cá nhân, CPU Intel Core i5-11400H, Python 3.12, YOLO26n, imgsz 480.
 
 ## 1. Dữ liệu và rà nhãn
